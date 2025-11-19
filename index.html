@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prabhakaran M</title>
+    <link rel="stylesheet" href="style.css" />
+    <link type="module" href="script.js" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter&family=Roboto&family=Open+Sans&display=swap"rel="stylesheet"/>
+
+    <style>
+        *{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color:white;
+}
+#top{
+    background-color:#2d3748;
+    width: auto;
+    height: 4rem;
+    display: flex;
+    position:relative;
+    /*border-bottom:white 5px solid;*/
+    } 
+
+#profile_img{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    position: absolute;
+    top:0.3rem;
+    right:2rem;
+    
+}  
+.nav_list .ul_list{
+    position:relative;
+    display: flex;
+    list-style: none;
+    gap: 15rem;
+    left: 37rem;
+    flex-wrap: nowrap;
+}
+.ul_list{
+    position: absolute;
+    flex-direction: row;
+    top: 1.5rem;
+    text-decoration: none;
+}
+.ul_list li a {
+    text-decoration: none;
+    font-size:medium;
+    color: white;
+    font-family: 'inter', sans-serif, 'roboto', 'open sans';
+    font-weight: bold;
+    transition:0.2s ease-in-out;
+    display: inline-block;
+}
+li a:hover{
+    transform: scale(1.1);
+    border-radius: 5px;
+    background-color:#4a5568;
+}
+.second_div{
+    /*background: linear-gradient(190deg,#076585,rgba(225,255,225,0.10) );*/
+    width: auto;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* border: #000000 solid 2px; */
+    gap: 5%;
+}
+.bt{
+    width: 5rem;
+    height: 2rem;
+    border-radius: 0.9rem;
+    border: none;
+    cursor: pointer;
+    background-color:#ced3d7;
+    font-weight: bold;
+    font-family: 'inter', sans-serif, 'roboto', 'open sans';
+    margin-top: 1rem;
+}
+.one{
+    left:40%;
+}
+.three{
+    right:40%;
+}
+.bt:hover{
+    background-color:#91C4C3;
+    border: #ced2d9 solid 5px;
+    color: whitesmoke;
+}
+.container{
+    display: grid;
+    grid-template-columns:repeat(3,minmax(100px,1fr));
+    row-gap:2rem;
+    column-gap:5rem;
+    justify-items: center;
+    
+    
+}
+.grid_item{
+    background: white;
+    /*border:solid .5px;*/
+    margin: 0.5rem;
+    border-radius: 20px;
+    width: 20rem;
+    height: 20rem;
+    margin-top: 2rem;
+    position: relative;
+    /*box-shadow: 5px 5px 3px silver;*/
+}
+@supports (display: flex){
+.container{
+    display: grid;
+}
+}
+.item1{
+    position: relative;
+}
+.css{
+    width: 5.5rem;
+    height: 5.5rem;
+    top: 1rem;
+    margin-left: 7rem;
+    margin-top: 1rem;
+}
+.item2{
+    position: relative;
+}
+.html{
+    width: 5.5rem;
+    height: 5.5rem;
+    top: 1rem;
+    margin-left: 7rem;
+    margin-top: 1rem;
+}
+
+.js{
+    width: 5.5rem;
+    height: 5.5rem;
+    top: 1rem;
+    margin-left: 7rem;
+    margin-top: 1rem;
+    
+}
+.wireframe{
+    width: 5.5rem;
+    height: 5.5rem;
+    top: 1rem;
+    margin-left: 7rem;
+    margin-top: 1rem;
+}
+.figma{
+    width: 5.5rem;
+    height: 5.5rem;
+    top: 1rem;
+    margin-left: 7rem;
+    margin-top: 1rem;
+}
+.wordpress{
+    width: 5.5rem;
+    height: 5.5rem;
+    top: 1rem;
+    margin-left: 7rem;
+    margin-top: 1rem;
+}
+.grid_item::after, .grid_item::before{
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-image:conic-gradient(#f9d751, #ffad53, #f7875f, #e5686b, #cc5075, #ae3f7a, #8e3479, #6c2d72,#f9d751);
+    background-image:conic-gradient(from var(--angle), transparent 1%, #f9d751, #ffad53, #f7875f, #e5686b, #cc5075, #ae3f7a, #8e3479, #6c2d72,#f9d751);
+    z-index: -1;
+    padding: 3px;
+    border-radius:20px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    animation:3.5s spin linear infinite;
+}
+.grid_item::before{
+    filter: blur(15px);
+}
+@property --angle{
+    syntax: '<angle>';
+    inherits: false;
+    initial-value: 0deg;
+}
+@keyframes spin{
+    form{
+        --angle:0deg;
+    }
+    to{
+        --angle:360deg;
+    }
+}
+.item-text1{
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-family:'Roboto', sans-serif, 'open sans';
+    color:#2d3748;
+    margin-top: 3rem;
+    text-align:left;
+    margin: 2rem;
+}
+.item-text2{
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-family:'Roboto', sans-serif, 'open sans';
+    color:#2d3748;
+    margin: 1rem;
+    text-align:left;
+}
+.item-text3{
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-family:'Roboto', sans-serif, 'open sans';
+    color:#2d3748;
+    text-align: left;
+    margin: 1rem;
+    margin-top: 3rem;
+}
+.item-text4{
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-family:'Roboto', sans-serif, 'open sans';
+    color:#2d3748;
+    text-align:left;
+    margin: 1rem;
+}
+.item-text5{
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-family:'Roboto', sans-serif, 'open sans';
+    color:#2d3748;
+    text-align:left;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.figma-link{
+    text-align: center;
+    color: blue;
+    text-decoration: none;
+}
+.figma-link:hover{
+    text-decoration: underline;
+    color:gold;
+}
+.item-text6{
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-family:'Roboto', sans-serif;
+    color:#2d3748;
+    text-align:left;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.link-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2rem;
+}
+.link-button6{ 
+    text-align: center;
+    border: none;
+    /*border: 2px solid #2d3748;*/
+    border-radius: 1rem;
+    padding: 0.5rem;
+    background:linear-gradient(120deg, #8A2387 0%,#E94057 50%,#F27121 100%);
+    transition:transform 0.3s ease-in-out;
+}
+.link-button6 a{
+    text-decoration:none;
+    font-size:1rem;
+}
+.link-button6 a:hover{
+    color:antiquewhite;
+}
+.link-button6 h3 a {
+    color:white; 
+}
+.link-button6:hover{
+    transform:translateY(-5px);
+    box-shadow: 0 1px 8px #2d3748;
+}
+.link-div5{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-top: 1rem;
+}
+.link-button5{
+    text-align: center;
+    border: none;
+    /*border: 2px solid #2d3748;*/
+    border-radius: 1rem;
+    padding: 0.5rem;
+    background:linear-gradient(120deg, #8A2387 0%,#E94057 50%,#F27121 100%);
+    transition:transform 0.3s ease-in-out;
+}
+.link-button5 a{
+    text-decoration: none;
+    font-size: 1rem;
+}
+.link-button5 h3 a{
+    color: white;
+}
+.link-button5:hover{
+    transform:translateY(-5px);
+    box-shadow: 0 1px 8px #2d3748;
+}
+.link-button5 h3 a:hover{
+    color: antiquewhite;
+    text-decoration: none;
+}
+.link-div4{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-top: 1rem;
+}
+.link-button4{
+    text-align: center;
+    border: none;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    background:linear-gradient(120deg, #8A2387 0%,#E94057 50%,#F27121 100%);
+    transition:transform 0.3s ease-in-out;
+}
+.link-button4 h3 a{
+    text-decoration: none;
+    font-size: 1rem;
+    color: white;
+}
+.link-button4:hover{
+    transform:translateY(-5px);
+    box-shadow: 0 1px 8px #2d3748;
+}
+.link-button4 h3 a:hover{
+    color: antiquewhite;
+    text-decoration: none;
+}
+
+
+/*.sdc{
+    position: absolute;*/
+    /* border: 2px solid black; */
+    /*height: 25dvh;
+    width:20rem;
+    display:flex;
+    margin-top:6rem;
+    justify-content: center;
+    align-items: center;*/
+    /*transform: translateY(calc(5%));*/
+    /*border-radius: 10px;
+}
+.for_one{
+    margin-left: 1rem;
+}*/
+#top > button{
+    position: absolute;
+    display: flex;
+    width: 15rem;
+    height: 2rem;
+    border-radius:2rem;
+    margin-top: 1rem;
+    border: solid 1px #ffffff;
+    right: 10rem;
+    background-color: white;
+    opacity: 90%;
+}
+.search_logo{
+    position: absolute;
+    display: flex;
+    margin-left:.5rem;
+    margin-top: 0.2rem;
+    cursor: pointer;
+}
+.search_input{
+    position: absolute;
+    display: flex;
+   /*  border-radius: 7px; */
+    height: 1.5rem;
+    margin-left: 2.2rem;
+    width: 12rem;
+    border: none;
+    margin-top: 0.2rem;
+    background-color: white;
+    outline: none;
+
+}
+.thired_div{
+    /*background-color: #076585;*/
+    display: flex;
+    height: 70rem;
+    width: auto;
+    margin-top: 2rem;
+    /*border: black solid 2px;*/
+    margin-left: 10rem;
+    
+}
+/*#figma_one{
+    background-image:url(assets/Group\ 133.png);
+    background-repeat:no-repeat;
+}*/
+#figma_text{
+    font-size:3rem;
+    text-align: center;
+    margin-top: 7rem;
+}
+/*#figma2{
+    background-image:url(assets/phone2.png);
+    background-repeat: no-repeat;
+}*/
+.figma_pic{
+    margin-top:8rem;
+    margin-left: 5rem;
+    filter: drop-shadow(0 0 0.75rem black);
+}
+.thired_container{
+    background-color:#a2d6f9;
+}
+.about_contant{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    align-items: center;
+    margin-top: 3rem;
+
+}
+.about_pic{
+    text-align: center;
+}
+.about_pic img{
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+.about_title{
+    text-align: center;
+    margin-top: 5rem;
+    /*border-bottom: solid 3px #333;*/
+    padding-bottom: 0.5rem;
+    font-size: 2.5rem;
+    color: #333;
+}
+.about_text p{
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: #666;
+    line-height: 1.8;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.about_text h3 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+.skills{
+    margin: 2rem 0;
+    /*border: solid 1px #333;*/
+}
+.skills h3{
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+.skill_list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.skill-tag {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    padding: 0.5rem 1.2rem;
+    border-radius: 25px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor:grab;
+}
+.skill-tag:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+/*slider*/
+.slider{
+    position: relative;
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    margin-top: 0;
+    object-fit: cover;
+}
+.slider-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+.slide {
+    display: none;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    animation: fadeIn 1s;
+}
+.slide.active {
+    display: block;
+}
+
+.slide-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    background: rgba(0,0,0,0.5);
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+.slide-content h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.slide-content p {
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+.slide img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.3);
+    color: #fff;
+    border: none;
+    padding: 1rem 1.5rem;
+    font-size: 2rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+    z-index: 10;
+}
+
+.slider-btn:hover {
+    background: rgba(255,255,255,0.5);
+}
+
+.slider-btn.prev {
+    left: 20px;
+}
+
+.slider-btn.next {
+    right: 20px;
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.5);
+    cursor: pointer;
+    transition: background 0.3s;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.dot.active {
+    background: #fff;
+}
+/* form*/
+.contact-section {
+    padding: 5rem 0;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #333;
+}
+
+.contact-form {
+    max-width: 600px;
+    /*margin: 5 auto;*/
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 20px 20px rgba(0,0,0,0.1);
+    margin-left: 80rem;
+    
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 30rem;
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease-in-out;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.form-group input.error,
+.form-group textarea.error {
+    border-color: #e74c3c;
+}
+
+.error-message {
+    display: block;
+    color: #e74c3c;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+    min-height: 20px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+/* footer */
+footer{
+    background-color: #2d3748;
+    color: #fff;
+    padding: 3rem 0 1rem;
+}
+.footer_content{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+    margin-left: 10rem;
+}
+.section h1{
+    margin-bottom: 1rem;
+    color: #ffd700;
+    font-size: 1.3rem;
+}
+.section p{
+    margin-bottom: 0.5rem;
+    color: #ecf0f1;
+    font-size: 1.2rem;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.about_p{
+    text-align:start;
+    text-wrap: none;
+}
+section ul{
+    list-style: none;
+    
+}
+.section ul li{
+    margin-bottom: 0.5rem;
+    list-style-type:none;
+}
+.section ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    transition: color 0.3s;
+    font-size: 1.2rem;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.section ul li a:hover{
+    color: #ffd700;
+}
+
+.social_media {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    color: #ffffff; 
+    text-decoration: none;
+    transition: color 0.3s;
+    text-decoration: none;
+}
+.social_media :hover{
+    color: #ffd700;
+    transform: translateX(5px);
+}
+.social_media a{
+    font-size: 1.2rem;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #34495e;
+    color: #95a5a6;
+}
+    </style>
+
+</head>
+<body>
+    <header>
+    <div id="top">
+        <a href=""><img id="profile_img" src="./assets/profile_pic.png"></a>
+        <button class="search_btn" type="submit">
+
+            <img class="search_logo" src="data:image/svg+xml;base64,
+            PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0P
+            SIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvci
+            Igc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0i
+            cm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLXNlYXJjaC1pY29uIGx1Y2lkZS1zZWFyY2giPjxwYX
+            RoIGQ9Im0yMSAyMS00LjM0LTQuMzQiLz48Y2lyY2xlIGN4PSIxMSIgY3k9IjExIiByPSI4Ii8+PC9zdmc+">
+            <input class="search_input" type="text" placeholder="Search..." />
+        </button>
+        <nav class="nav_list">
+            <ul class="ul_list">
+                <!-- <li> <a href="">HOME</a></li> -->
+                <li> <a href="">PORTFOLIO</a></li>
+                <li> <a href="">ABOUT</a></li>
+                <li> <a href="">CONTACT</a></li>
+            </ul>
+        </nav>
+    </div>
+    </header>
+    
+    <section class="slider">
+        <div class="slider-container">
+            <!--<div class="second_div">
+                <button class="bt one">Button1</button>
+                <button class="bt two">Button2</button>
+                <button class="bt three">Button3</button>
+                <div class="sdc">
+                <p class="for_one">this text for buttton1</p>
+                <p class="for_two">this text for buttton2</p>
+                <p class="for_three">this text for buttton3</p>
+                </div>
+            </div>-->
+                <div class="slide active">
+                    <img src="assets/slider1.png" alt="slide 1">
+                    <div class="slide-content">
+                        <h2>Welcome to My PortFolio</h2>
+                        <p>Creative Web developer and Designer</p>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="assets/slider2.png" alt="slide 2"></img>
+                    <div class="slide-content">
+                        <h2>Innovative Solutions</h2>
+                        <p>Turning Ideas into Reality</p>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="assets/slider3.png" alt="slide 3"></img>
+                    <div class="slide-content">
+                        <h3>Lets Work Together</h3>
+                        <p>Turning Ideas into Reality</p>
+                    </div>
+                </div>
+                
+                <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
+            <div class="slider-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </section>
+
+
+
+    <div class="container">
+        <div class="grid_item item1">
+            <img class="css" src="./assets/css_logo.png" alt="css_logo">
+            <div class="item-text1">
+                <p>CSS basic, Selectors & Combinator, Box Model,
+                    Positioning & Layout, Flexbox & Grid, Media Queries
+                    
+                </p>
+            </div>
+        </div>
+        <div class="grid_item item2">
+            <img class="html"  src="./assets/html_logo.png" alt="html_logo">
+            <div class="item-text2">
+                <p>HTML Structure, Elements, Attributes, Forms, Media, 
+                    Semantic Tags,  Media & Embeds, Forms & Inputs, ists & Tables
+                    HTML + CSS Integration.
+                </p>
+            </div>
+        </div>
+
+        <div class="grid_item item3">
+            <img class="js" src="./assets/js_logo.png" alt="js_logo">
+                <div class="item-text3">
+                    <p>
+                    Variables & Data Types, Control Structures, Functions,
+                    Objects & Arrays,  Closures,  Error Handling, ES6+ Features.
+                    </p>
+                </div>
+        </div>
+
+        <div class="grid_item item4">
+            <img class="wireframe" src="./assets/balsamiq.png" alt="wireframe_logo">
+            <div class="item-text4">
+                <p>
+                    Wireframing, Prototyping, User Testing, Usability Testing
+                    Designing website or app layouts, Planning user flows and navigation.
+                </p>
+            </div>
+            <div class="link-div4">
+                <button class="link-button4">
+                    <h3>
+                        <a href="https://balsamiq.cloud/sn369s9/pwlac1f/r6BDF?f=
+                        N4IgUiBcAMA0IDkpxAYWfAMhkAhKAjPAFqHwDSUA2gLoC+QA">
+                        balsamiq-project</a>
+                    </h3>
+                </button>
+            </div>
+        </div>
+
+        <div class="grid_item item5">
+            <img class="figma" src="./assets/figma.png" alt="figma_logo">
+            <div class="item-text5">
+                <p>
+                    Figma, Wireframing, Prototyping, User Testing, Usability Testing,
+                    Designing website or app layouts, Frames, 
+                    Layers & Groups, Plugins & Widgets.
+                </p>
+            </div>
+                <div class="link-div5">
+                    <button class="link-button5">
+                        <h3><a href="https://www.figma.com/proto/blUYOAbirkMqg3SoHWLTHQ/Untitled--Copy-?node-id=3-2&p=f&t=
+                        oxhOjG4sb0Sy6tKW-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point
+                        -node-id=3%3A2&show-proto-sidebar=1" target="" class="figma-link">figma-project</a></h3>
+                    </button>
+                </div>
+        </div>
+
+        <div class="grid_item item6">
+            <img class="wordpress" src="./assets/WordPress.png" alt="wordpress_logo">
+            <div class="item-text6">
+                <p>
+                    WordPress Structure, Customization, Theme Customization, 
+                    Plugin Development, Themes,  Plugins, Ustomization & Development
+                </p>
+            </div>
+            <div class="link-div">
+                <button class="link-button6">
+                    <h3><a href="https://dev-creativepick.pantheonsite.io/" target="_blank">WordPress project</a></h3>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!--About section-->
+    <section class="about">
+        <div class="about_container">
+            <h1 class="about_title">About</h1>
+            <div class="about_contant">
+                <div class="about_pic">
+                    <img src="assets/my_pic1.jpg" alt="my_pic">
+                </div>
+
+                <div class="about_text">
+                    <h3>Hello, I'm a Creative Web Developer</h3>
+                    <p>I'm a passionate and dedicated web developer with a strong focus on creating beautiful,<br> functional, and user-friendly websites. With years of experience in front-end development,<br> I specialize in turning complex problems into simple, elegant solutions.</p>
+                    <br>
+                    <br>
+                    <p>My expertise includes HTML5, CSS3, JavaScript, and modern web frameworks. I'm always<br> eager to learn new technologies and stay up-to-date with the latest trends in web development.</p>
+
+                    <div class="skills">
+                        <h3 class="skill-title">My Skills</h3>
+                        <div class="skill_list">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">MYSQL</span>
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <div class="thired_container">
+        <h1 id="figma_text">Figma</h1>
+        <div class="thired_div">
+        <div class="figma_pic pic_one"><img src="assets/phone1.png"></div>
+        <div class="figma_pic pic_two"><img src="assets/phone2.png"></div>
+        <div class="figma_pic pic_three"><img src="assets/phone3.png"></div>
+        </div>
+
+    </div>
+    
+    <section class="contact-section" id="contact">
+        <h2>Get In Touch</h2>
+        <div class="container">
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name">
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address">
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="address">Address *</label>
+                    <input type="text" id="address" name="address" placeholder="Enter your address">
+                    <span class="error-message" id="addressError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                    <span class="error-message" id="phoneError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Enter your message"></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="footer_container">
+            <div class="footer_content">
+                <div class="section">
+                    <h1>About</h1>
+                    <p class="about_p">I'm a passionate web developer<br>dedicated to creating beautiful<br>and functional websites.</p>
+                </div>
+                <div class="section">
+                    <h1>Quick Link</h1>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Portfolio</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="section">
+                    <h1>Contack Info</h1>
+                    <p>Email: prabha0351c@gmail.com</p>
+                    <p>Address: 123 Main St, City</p>
+                    <p>Phone: (123) 456-7890</p>
+                    <p></p>
+                </div>
+                <div class="section">
+                    <h1>Folow Me</h1>
+                    <div class="social_media">
+                        <a href="#" class="social_media">Facebook</a>
+                        <a href="#" class="social_media">Twitter</a>
+                        <a href="#" class="social_media">instagrame</a>
+                        <a href="#" class="social_media">Linkdin</a>
+                    </div>
+                </div>
+            </div>
+            <div class="bottom">
+                <p>&copy; 2025 Your Website. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        
+/*const container=document.querySelectorAll("second_div")
+const buttons=document.querySelectorAll(".bt")
+const text_list=["first","second","third"]
+let index=0
+buttons.forEach( (btn)=>{
+    btn.addEventListener("click",()=>{
+        if(btn.classList.contains("one")){/*
+            /*container.style.backgroundImage=`url("./assets/${text_list[first]}.jpg")`*/
+        /* }else if(btn.classList.contains("two")){
+            index=1
+        }else if(btn.classList.contains("three")){
+            index=2
+        }
+    })
+})*/
+document.addEventListener('DOMContentLoaded', () => {
+let currentSlideIndex = 0;
+    let autoplayInterval = null;
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+    const prevBtn = document.querySelector('.slider-btn.prev');
+    const nextBtn = document.querySelector('.slider-btn.next');
+
+    const updateActiveSlide = (index) => {
+        slides.forEach(slide => slide.classList.remove('active'));
+        dots.forEach(dot => dot.classList.remove('active'));
+
+        if (slides[index]) {
+            slides[index].classList.add('active');
+        }
+        if (dots[index]) {
+            dots[index].classList.add('active');
+        }
+    };
+
+    const goToSlide = (index) => {
+        if (!slides.length) return;
+        const totalSlides = slides.length;
+        currentSlideIndex = (index + totalSlides) % totalSlides;
+        updateActiveSlide(currentSlideIndex);
+    };
+
+    const changeSlide = (direction = 1) => {
+        goToSlide(currentSlideIndex + direction);
+    };
+
+    const startAutoplay = () => {
+        stopAutoplay();
+        autoplayInterval = setInterval(() => changeSlide(1), 5000);
+    };
+
+    const stopAutoplay = () => {
+        if (autoplayInterval) {
+            clearInterval(autoplayInterval);
+            autoplayInterval = null;
+        }
+    };
+
+    if (slides.length) {
+        updateActiveSlide(currentSlideIndex);
+        startAutoplay();
+
+        prevBtn?.addEventListener('click', () => {
+            changeSlide(-1);
+            startAutoplay();
+        });
+
+        nextBtn?.addEventListener('click', () => {
+            changeSlide(1);
+            startAutoplay();
+        });
+
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                goToSlide(index);
+                startAutoplay();
+            });
+        });
+    }
+
+
+// Form Validation
+const contactForm = document.getElementById('contactForm');
+
+// Validation functions
+function validateName(name) {
+    const nameRegex = /^[a-zA-Z\s]{2,50}$/;
+    if (!name.trim()) {
+        return 'Name is required';
+    }
+    if (name.trim().length < 2) {
+        return 'Name must be at least 2 characters';
+    }
+    if (!nameRegex.test(name)) {
+        return 'Name should only contain letters and spaces';
+    }
+    return '';
+}
+
+function validateEmail(email) {
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!email.trim()) {
+        return 'Email is required';
+    }
+    if (!emailRegex.test(email)) {
+        return 'Please enter a valid email address';
+    }
+    return '';
+}
+
+function validateAddress(address) {
+    if (!address.trim()) {
+        return 'Address is required';
+    }
+    if (address.trim().length < 5) {
+        return 'Address must be at least 5 characters';
+    }
+    return '';
+}
+
+function validatePhone(phone) {
+    if (phone.trim()) {
+        const phoneRegex = /^[\d\s\-\+\(\)]{10,}$/;
+        if (!phoneRegex.test(phone)) {
+            return 'Please enter a valid phone number';
+        }
+    }
+    return '';
+}
+
+function validateMessage(message) {
+    if (message.trim() && message.trim().length < 10) {
+        return 'Message must be at least 10 characters if provided';
+    }
+    return '';
+}
+
+// Display error message
+function showError(inputId, errorId, message) {
+    const input = document.getElementById(inputId);
+    const errorElement = document.getElementById(errorId);
+    
+    if (input && errorElement) {
+        if (message) {
+            input.classList.add('error');
+            errorElement.textContent = message;
+        } else {
+            input.classList.remove('error');
+            errorElement.textContent = '';
+        }
+    }
+}
+
+// Validate individual field
+function validateField(fieldId, errorId, validator) {
+    const field = document.getElementById(fieldId);
+    if (field) {
+        const error = validator(field.value);
+        showError(fieldId, errorId, error);
+        return error === '';
+    }
+    return false;
+}
+
+// Form submission handler
+if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Get form values
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const address = document.getElementById('address').value;
+        const phone = document.getElementById('phone').value;
+        const message = document.getElementById('message').value;
+        
+        // Validate all fields
+        let isValid = true;
+        
+        isValid = validateField('name', 'nameError', validateName) && isValid;
+        isValid = validateField('email', 'emailError', validateEmail) && isValid;
+        isValid = validateField('address', 'addressError', validateAddress) && isValid;
+        isValid = validateField('phone', 'phoneError', validatePhone) && isValid;
+        isValid = validateField('message', 'messageError', validateMessage) && isValid;
+        
+        if (isValid) {
+            // Form is valid - show success message
+            alert('Form submitted successfully! Thank you for contacting us.');
+            
+            // Reset form
+            contactForm.reset();
+            
+            // Clear all error messages
+            document.querySelectorAll('.error-message').forEach(error => {
+                error.textContent = '';
+            });
+            document.querySelectorAll('.error').forEach(input => {
+                input.classList.remove('error');
+            });
+        } else {
+            // Scroll to first error
+            const firstError = document.querySelector('.error');
+            if (firstError) {
+                firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        }
+    });
+    
+    // Real-time validation on blur
+    const nameInput = document.getElementById('name');
+    const emailInput = document.getElementById('email');
+    const addressInput = document.getElementById('address');
+    const phoneInput = document.getElementById('phone');
+    const messageInput = document.getElementById('message');
+    
+    if (nameInput) {
+        nameInput.addEventListener('blur', () => {
+            validateField('name', 'nameError', validateName);
+        });
+    }
+    
+    if (emailInput) {
+        emailInput.addEventListener('blur', () => {
+            validateField('email', 'emailError', validateEmail);
+        });
+    }
+    
+    if (addressInput) {
+        addressInput.addEventListener('blur', () => {
+            validateField('address', 'addressError', validateAddress);
+        });
+    }
+    
+    if (phoneInput) {
+        phoneInput.addEventListener('blur', () => {
+            validateField('phone', 'phoneError', validatePhone);
+        });
+    }
+    
+    if (messageInput) {
+        messageInput.addEventListener('blur', () => {
+            validateField('message', 'messageError', validateMessage);
+        });
+    }
+}
+// Smooth scrolling for navigation links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+    });
+});
+})
